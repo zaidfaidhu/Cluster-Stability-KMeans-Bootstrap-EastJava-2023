@@ -68,19 +68,74 @@ Kemiskinan masih menjadi persoalan sosial ekonomi di Indonesia. Jawa Timur, seba
 
 # 📊 **Data dan Variabel**
 
-| 📌 **Sumber Data:** Badan Pusat Statistik (BPS) Provinsi Jawa Timur<br>📅 **Tahun:** 2023<br>📍 **Unit Analisis:** 38 kabupaten/kota (29 kabupaten dan 9 kota)<br>🧩 **Variabel:** 6 indikator sosial ekonomi (X1–X6) |
-| --- |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">📌 <b>Sumber Data:</b> Badan Pusat Statistik (BPS) Provinsi Jawa Timur<br>📅 <b>Tahun:</b> 2023<br>📍 <b>Unit Analisis:</b> 38 kabupaten/kota (29 kabupaten dan 9 kota)<br>🧩 <b>Variabel:</b> 6 indikator sosial ekonomi (X1–X6)</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+
+</div>
 
 ### Variabel
 
-| Kode | Indikator | Satuan | Dimensi |
-| ---- | --------- | ------ | ------- |
-| X1 | Angka Harapan Hidup (AHH) | Tahun | Kesehatan |
-| X2 | Rata-rata Lama Sekolah (RLS) | Tahun | Pendidikan |
-| X3 | Angka Melek Huruf (AMH) | % | Pendidikan |
-| X4 | Pengeluaran Per Kapita (Makanan dan Non-Makanan) | Rupiah | Daya beli |
-| X5 | Persentase Penduduk Miskin | % | Kesejahteraan |
-| X6 | Upah Minimum Kabupaten/Kota (UMK) | Rupiah/bulan | Ekonomi |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Kode</th>
+      <th align="center">Indikator</th>
+      <th align="center">Satuan</th>
+      <th align="center">Dimensi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">X1</td>
+      <td align="center">Angka Harapan Hidup (AHH)</td>
+      <td align="center">Tahun</td>
+      <td align="center">Kesehatan</td>
+    </tr>
+    <tr>
+      <td align="center">X2</td>
+      <td align="center">Rata-rata Lama Sekolah (RLS)</td>
+      <td align="center">Tahun</td>
+      <td align="center">Pendidikan</td>
+    </tr>
+    <tr>
+      <td align="center">X3</td>
+      <td align="center">Angka Melek Huruf (AMH)</td>
+      <td align="center">%</td>
+      <td align="center">Pendidikan</td>
+    </tr>
+    <tr>
+      <td align="center">X4</td>
+      <td align="center">Pengeluaran Per Kapita (Makanan dan Non-Makanan)</td>
+      <td align="center">Rupiah</td>
+      <td align="center">Daya beli</td>
+    </tr>
+    <tr>
+      <td align="center">X5</td>
+      <td align="center">Persentase Penduduk Miskin</td>
+      <td align="center">%</td>
+      <td align="center">Kesejahteraan</td>
+    </tr>
+    <tr>
+      <td align="center">X6</td>
+      <td align="center">Upah Minimum Kabupaten/Kota (UMK)</td>
+      <td align="center">Rupiah/bulan</td>
+      <td align="center">Ekonomi</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ---
 
@@ -104,12 +159,36 @@ flowchart LR
 
 **Ringkasan metode**
 
-| Metode | Peran dalam analisis |
-| ------ | -------------------- |
-| **K-Means** | Metode partisi (non-hierarki): membagi objek ke K kluster dengan meminimalkan jarak kuadrat ke *centroid* |
-| **Bootstrap** | Mengambil sampel ulang berukuran n = 38 dengan pengembalian sebanyak B kali untuk melihat konsistensi hasil |
-| **Indeks Jaccard** | Mencocokkan label kluster bootstrap dengan kluster asli dan mengukur kestabilan tiap kluster (Hennig, 2007) |
-| **ARI** | Kesamaan dua partisi yang dikoreksi kebetulan (−1 s.d. 1; mendekati 1 berarti konsisten) |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Metode</th>
+      <th align="center">Peran dalam analisis</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><b>K-Means</b></td>
+      <td align="left">Metode partisi (non-hierarki): membagi objek ke K kluster dengan meminimalkan jarak kuadrat ke <i>centroid</i></td>
+    </tr>
+    <tr>
+      <td align="center"><b>Bootstrap</b></td>
+      <td align="left">Mengambil sampel ulang berukuran n = 38 dengan pengembalian sebanyak B kali untuk melihat konsistensi hasil</td>
+    </tr>
+    <tr>
+      <td align="center"><b>Indeks Jaccard</b></td>
+      <td align="left">Mencocokkan label kluster bootstrap dengan kluster asli dan mengukur kestabilan tiap kluster (Hennig, 2007)</td>
+    </tr>
+    <tr>
+      <td align="center"><b>ARI</b></td>
+      <td align="left">Kesamaan dua partisi yang dikoreksi kebetulan (−1 s.d. 1; mendekati 1 berarti konsisten)</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 Kriteria kestabilan Jaccard (Hennig, 2007): **sangat stabil** (≥ 0,85), **stabil** (0,75–0,85), **meragukan** (0,60–0,75), **tidak stabil** (< 0,60).
 
@@ -121,12 +200,36 @@ Kriteria kestabilan Jaccard (Hennig, 2007): **sangat stabil** (≥ 0,85), **stab
 
 **Identifikasi pencilan.** Dua pendekatan dipakai: (1) univariat dengan aturan IQR dan (2) multivariat dengan jarak Mahalanobis kuadrat (batas kritis χ²₀,₉₇₅;₆ = 14,45).
 
-| Indikator | Wilayah pencilan univariat (IQR) |
-| --------- | -------------------------------- |
-| AMH | Kab. Sampang (84,00) |
-| Pengeluaran | Kota Surabaya (Rp2.445.917) |
-| % Miskin | Kab. Sampang (21,76) |
-| UMK | Kab. Pasuruan, Sidoarjo, Mojokerto, Gresik, dan Kota Surabaya (Rp4,50–4,53 juta) |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Indikator</th>
+      <th align="center">Wilayah pencilan univariat (IQR)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">AMH</td>
+      <td align="left">Kab. Sampang (84,00)</td>
+    </tr>
+    <tr>
+      <td align="center">Pengeluaran</td>
+      <td align="left">Kota Surabaya (Rp2.445.917)</td>
+    </tr>
+    <tr>
+      <td align="center">% Miskin</td>
+      <td align="left">Kab. Sampang (21,76)</td>
+    </tr>
+    <tr>
+      <td align="center">UMK</td>
+      <td align="left">Kab. Pasuruan, Sidoarjo, Mojokerto, Gresik, dan Kota Surabaya (Rp4,50–4,53 juta)</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 <div align="center">
 <img src="Image/01_Mahalanobis_Outlier.png" alt="Outlier Multivariat Mahalanobis" width="75%">
@@ -140,14 +243,93 @@ Secara multivariat hanya **Kabupaten Sumenep** yang melampaui batas kritis (D² 
 
 ### Statistik Deskriptif
 
-| Indikator | Mean | SD | Min | Q1 | Median | Q3 | Max | IQR |
-| --------- | ---- | -- | --- | -- | ------ | -- | --- | --- |
-| AHH (tahun) | 72,48 | 2,00 | 67,65 | 71,14 | 73,26 | 73,57 | 75,00 | 2,44 |
-| RLS (tahun) | 8,71 | 1,50 | 5,96 | 7,87 | 8,20 | 9,90 | 11,63 | 2,03 |
-| AMH (%) | 93,66 | 3,92 | 84,00 | 91,25 | 94,50 | 96,00 | 99,00 | 4,75 |
-| Pengeluaran per kapita (juta Rp) | 1,30 | 0,38 | 0,74 | 1,04 | 1,18 | 1,58 | 2,45 | 0,54 |
-| Penduduk miskin (%) | 10,29 | 4,32 | 3,31 | 7,19 | 9,66 | 12,36 | 21,76 | 5,17 |
-| UMK (juta Rp) | 2,69 | 0,79 | 2,11 | 2,16 | 2,26 | 2,83 | 4,53 | 0,67 |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Indikator</th>
+      <th align="center">Mean</th>
+      <th align="center">SD</th>
+      <th align="center">Min</th>
+      <th align="center">Q1</th>
+      <th align="center">Median</th>
+      <th align="center">Q3</th>
+      <th align="center">Max</th>
+      <th align="center">IQR</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">AHH (tahun)</td>
+      <td align="center">72,48</td>
+      <td align="center">2,00</td>
+      <td align="center">67,65</td>
+      <td align="center">71,14</td>
+      <td align="center">73,26</td>
+      <td align="center">73,57</td>
+      <td align="center">75,00</td>
+      <td align="center">2,44</td>
+    </tr>
+    <tr>
+      <td align="center">RLS (tahun)</td>
+      <td align="center">8,71</td>
+      <td align="center">1,50</td>
+      <td align="center">5,96</td>
+      <td align="center">7,87</td>
+      <td align="center">8,20</td>
+      <td align="center">9,90</td>
+      <td align="center">11,63</td>
+      <td align="center">2,03</td>
+    </tr>
+    <tr>
+      <td align="center">AMH (%)</td>
+      <td align="center">93,66</td>
+      <td align="center">3,92</td>
+      <td align="center">84,00</td>
+      <td align="center">91,25</td>
+      <td align="center">94,50</td>
+      <td align="center">96,00</td>
+      <td align="center">99,00</td>
+      <td align="center">4,75</td>
+    </tr>
+    <tr>
+      <td align="center">Pengeluaran per kapita (juta Rp)</td>
+      <td align="center">1,30</td>
+      <td align="center">0,38</td>
+      <td align="center">0,74</td>
+      <td align="center">1,04</td>
+      <td align="center">1,18</td>
+      <td align="center">1,58</td>
+      <td align="center">2,45</td>
+      <td align="center">0,54</td>
+    </tr>
+    <tr>
+      <td align="center">Penduduk miskin (%)</td>
+      <td align="center">10,29</td>
+      <td align="center">4,32</td>
+      <td align="center">3,31</td>
+      <td align="center">7,19</td>
+      <td align="center">9,66</td>
+      <td align="center">12,36</td>
+      <td align="center">21,76</td>
+      <td align="center">5,17</td>
+    </tr>
+    <tr>
+      <td align="center">UMK (juta Rp)</td>
+      <td align="center">2,69</td>
+      <td align="center">0,79</td>
+      <td align="center">2,11</td>
+      <td align="center">2,16</td>
+      <td align="center">2,26</td>
+      <td align="center">2,83</td>
+      <td align="center">4,53</td>
+      <td align="center">0,67</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 Ketimpangan paling menonjol pada dimensi kemiskinan dan ekonomi: persentase penduduk miskin berkisar **3,31% (Kota Batu)** hingga **21,76% (Kabupaten Sampang)**. Rata-rata UMK (Rp2,69 juta) lebih tinggi daripada median (Rp2,26 juta), menandakan sebaran menceng ke kanan. Perbedaan skala antarindikator menegaskan perlunya standarisasi sebelum menghitung jarak.
 
@@ -167,15 +349,56 @@ Koefisien kemencengan: AHH (−0,90; ke kiri), RLS (0,31; relatif simetris), AMH
 
 Hubungan antarindikator konsisten dengan teori pembangunan manusia:
 
-| Hubungan | r | Interpretasi |
-| -------- | - | ------------ |
-| RLS – AMH | 0,87 | Searah, kuat |
-| RLS – Pengeluaran | 0,79 | Searah, kuat |
-| AHH – AMH | 0,78 | Searah, kuat |
-| % Miskin – RLS | −0,81 | Berlawanan, kuat |
-| % Miskin – AMH | −0,79 | Berlawanan, kuat |
-| % Miskin – Pengeluaran | −0,65 | Berlawanan, sedang |
-| UMK – indikator lain | \|r\| ≤ 0,53 | Lemah–sedang, memberi dimensi informasi tersendiri |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Hubungan</th>
+      <th align="center">r</th>
+      <th align="center">Interpretasi</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">RLS – AMH</td>
+      <td align="center">0,87</td>
+      <td align="center">Searah, kuat</td>
+    </tr>
+    <tr>
+      <td align="center">RLS – Pengeluaran</td>
+      <td align="center">0,79</td>
+      <td align="center">Searah, kuat</td>
+    </tr>
+    <tr>
+      <td align="center">AHH – AMH</td>
+      <td align="center">0,78</td>
+      <td align="center">Searah, kuat</td>
+    </tr>
+    <tr>
+      <td align="center">% Miskin – RLS</td>
+      <td align="center">−0,81</td>
+      <td align="center">Berlawanan, kuat</td>
+    </tr>
+    <tr>
+      <td align="center">% Miskin – AMH</td>
+      <td align="center">−0,79</td>
+      <td align="center">Berlawanan, kuat</td>
+    </tr>
+    <tr>
+      <td align="center">% Miskin – Pengeluaran</td>
+      <td align="center">−0,65</td>
+      <td align="center">Berlawanan, sedang</td>
+    </tr>
+    <tr>
+      <td align="center">UMK – indikator lain</td>
+      <td align="center">|r| ≤ 0,53</td>
+      <td align="center">Lemah–sedang, memberi dimensi informasi tersendiri</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ---
 
@@ -187,14 +410,58 @@ $$Z_{ij} = \frac{X_{ij} - \bar{X}_j}{s_j}$$
 
 **Uji multikolinearitas (VIF).** Semua indikator memiliki VIF < 10 sehingga keenam indikator dipertahankan.
 
-| Indikator | VIF | Toleransi | Keterangan |
-| --------- | --- | --------- | ---------- |
-| AHH | 2,757 | 0,363 | Memenuhi |
-| RLS | 7,173 | 0,139 | Memenuhi |
-| AMH | 6,942 | 0,144 | Memenuhi |
-| Pengeluaran per kapita | 3,303 | 0,303 | Memenuhi |
-| % Penduduk miskin | 3,221 | 0,310 | Memenuhi |
-| UMK | 1,507 | 0,664 | Memenuhi |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Indikator</th>
+      <th align="center">VIF</th>
+      <th align="center">Toleransi</th>
+      <th align="center">Keterangan</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">AHH</td>
+      <td align="center">2,757</td>
+      <td align="center">0,363</td>
+      <td align="center">Memenuhi</td>
+    </tr>
+    <tr>
+      <td align="center">RLS</td>
+      <td align="center">7,173</td>
+      <td align="center">0,139</td>
+      <td align="center">Memenuhi</td>
+    </tr>
+    <tr>
+      <td align="center">AMH</td>
+      <td align="center">6,942</td>
+      <td align="center">0,144</td>
+      <td align="center">Memenuhi</td>
+    </tr>
+    <tr>
+      <td align="center">Pengeluaran per kapita</td>
+      <td align="center">3,303</td>
+      <td align="center">0,303</td>
+      <td align="center">Memenuhi</td>
+    </tr>
+    <tr>
+      <td align="center">% Penduduk miskin</td>
+      <td align="center">3,221</td>
+      <td align="center">0,310</td>
+      <td align="center">Memenuhi</td>
+    </tr>
+    <tr>
+      <td align="center">UMK</td>
+      <td align="center">1,507</td>
+      <td align="center">0,664</td>
+      <td align="center">Memenuhi</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 **Uji kecenderungan kluster (Statistik Hopkins).** Dengan n = 10 titik sampel diperoleh **H = 0,6622**; pada tiga seed berbeda rata-ratanya 0,6542 (rentang 0,6344–0,6659). Seluruh nilai berada di atas 0,50, sehingga data memiliki kecenderungan membentuk kluster, namun dengan separasi **moderat**. Karena itu, evaluasi stabilitas pasca-klasterisasi tetap penting.
 
@@ -210,14 +477,65 @@ Dievaluasi pada K = 1–10 (`nstart = 50`) dengan tiga kriteria: Elbow (WSS), Av
 <img src="Image/04_Penentuan_K_Optimal.png" alt="Penentuan jumlah kluster optimal" width="90%">
 </div>
 
-| K | Total WSS | Avg. Silhouette | Gap Statistic | SE(Gap) |
-| - | --------- | --------------- | ------------- | ------- |
-| 1 | 222,00 | – | 0,2323 | 0,0506 |
-| 2 | 123,66 | 0,3700 | 0,1704 | 0,0369 |
-| 3 | 79,51 | 0,3681 | 0,2537 | 0,0370 |
-| **4** | **63,15** | **0,3748** | **0,2847** | **0,0366** |
-| 5 | 53,01 | 0,3903 | 0,2798 | 0,0375 |
-| 6 | 45,80 | 0,3705 | 0,2691 | 0,0386 |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">K</th>
+      <th align="center">Total WSS</th>
+      <th align="center">Avg. Silhouette</th>
+      <th align="center">Gap Statistic</th>
+      <th align="center">SE(Gap)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">1</td>
+      <td align="center">222,00</td>
+      <td align="center">–</td>
+      <td align="center">0,2323</td>
+      <td align="center">0,0506</td>
+    </tr>
+    <tr>
+      <td align="center">2</td>
+      <td align="center">123,66</td>
+      <td align="center">0,3700</td>
+      <td align="center">0,1704</td>
+      <td align="center">0,0369</td>
+    </tr>
+    <tr>
+      <td align="center">3</td>
+      <td align="center">79,51</td>
+      <td align="center">0,3681</td>
+      <td align="center">0,2537</td>
+      <td align="center">0,0370</td>
+    </tr>
+    <tr>
+      <td align="center"><b>4</b></td>
+      <td align="center"><b>63,15</b></td>
+      <td align="center"><b>0,3748</b></td>
+      <td align="center"><b>0,2847</b></td>
+      <td align="center"><b>0,0366</b></td>
+    </tr>
+    <tr>
+      <td align="center">5</td>
+      <td align="center">53,01</td>
+      <td align="center">0,3903</td>
+      <td align="center">0,2798</td>
+      <td align="center">0,0375</td>
+    </tr>
+    <tr>
+      <td align="center">6</td>
+      <td align="center">45,80</td>
+      <td align="center">0,3705</td>
+      <td align="center">0,2691</td>
+      <td align="center">0,0386</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 WSS turun tajam hingga K = 4 lalu melandai; Gap Statistic mencapai puncak lokal pada K = 4. Silhouette sedikit lebih tinggi pada K = 5 (0,3903), tetapi dengan mempertimbangkan keseimbangan antara kekompakan statistik dan interpretabilitas (memisahkan kawasan industri ber-UMK tinggi dari kelompok kota maju), **K = 4 ditetapkan sebagai jumlah kluster optimal**.
 
@@ -227,30 +545,162 @@ K-Means dijalankan pada data terstandarisasi dengan `K = 4`, `nstart = 50`, dan 
 
 **Profil rata-rata indikator (skala asli)**
 
-| Kluster | n | AHH | RLS | AMH (%) | Pengeluaran (Rp) | Miskin (%) | UMK (Rp) |
-| ------- | - | --- | --- | ------- | ---------------- | ---------- | -------- |
-| 1 – Sentra Industri | 5 | 73,43 | 9,84 | 96,80 | 1.721.897 | 7,93 | 4.517.202 |
-| 2 – Perkotaan Maju | 8 | 73,52 | 10,71 | 97,38 | 1.687.866 | 5,70 | 2.662.175 |
-| 3 – Agraris Menengah | 17 | 73,09 | 8,29 | 93,82 | 1.129.608 | 10,60 | 2.372.945 |
-| 4 – Prioritas Kemiskinan | 8 | 69,53 | 6,88 | 87,62 | 1.017.320 | 15,70 | 2.272.215 |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Kluster</th>
+      <th align="center">n</th>
+      <th align="center">AHH</th>
+      <th align="center">RLS</th>
+      <th align="center">AMH (%)</th>
+      <th align="center">Pengeluaran (Rp)</th>
+      <th align="center">Miskin (%)</th>
+      <th align="center">UMK (Rp)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">1 – Sentra Industri</td>
+      <td align="center">5</td>
+      <td align="center">73,43</td>
+      <td align="center">9,84</td>
+      <td align="center">96,80</td>
+      <td align="center">1.721.897</td>
+      <td align="center">7,93</td>
+      <td align="center">4.517.202</td>
+    </tr>
+    <tr>
+      <td align="center">2 – Perkotaan Maju</td>
+      <td align="center">8</td>
+      <td align="center">73,52</td>
+      <td align="center">10,71</td>
+      <td align="center">97,38</td>
+      <td align="center">1.687.866</td>
+      <td align="center">5,70</td>
+      <td align="center">2.662.175</td>
+    </tr>
+    <tr>
+      <td align="center">3 – Agraris Menengah</td>
+      <td align="center">17</td>
+      <td align="center">73,09</td>
+      <td align="center">8,29</td>
+      <td align="center">93,82</td>
+      <td align="center">1.129.608</td>
+      <td align="center">10,60</td>
+      <td align="center">2.372.945</td>
+    </tr>
+    <tr>
+      <td align="center">4 – Prioritas Kemiskinan</td>
+      <td align="center">8</td>
+      <td align="center">69,53</td>
+      <td align="center">6,88</td>
+      <td align="center">87,62</td>
+      <td align="center">1.017.320</td>
+      <td align="center">15,70</td>
+      <td align="center">2.272.215</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 **Centroid (skala Z-score)**
 
-| Kluster | AHH | RLS | AMH | Pengeluaran | % Miskin | UMK |
-| ------- | --- | --- | --- | ----------- | -------- | --- |
-| 1 | 0,477 | 0,756 | 0,802 | 1,095 | −0,547 | **2,309** |
-| 2 | 0,521 | **1,335** | 0,948 | 1,006 | **−1,063** | −0,041 |
-| 3 | 0,309 | −0,277 | 0,042 | −0,447 | 0,072 | −0,408 |
-| 4 | **−1,475** | **−1,220** | **−1,539** | −0,740 | **1,251** | −0,535 |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Kluster</th>
+      <th align="center">AHH</th>
+      <th align="center">RLS</th>
+      <th align="center">AMH</th>
+      <th align="center">Pengeluaran</th>
+      <th align="center">% Miskin</th>
+      <th align="center">UMK</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">1</td>
+      <td align="center">0,477</td>
+      <td align="center">0,756</td>
+      <td align="center">0,802</td>
+      <td align="center">1,095</td>
+      <td align="center">−0,547</td>
+      <td align="center"><b>2,309</b></td>
+    </tr>
+    <tr>
+      <td align="center">2</td>
+      <td align="center">0,521</td>
+      <td align="center"><b>1,335</b></td>
+      <td align="center">0,948</td>
+      <td align="center">1,006</td>
+      <td align="center"><b>−1,063</b></td>
+      <td align="center">−0,041</td>
+    </tr>
+    <tr>
+      <td align="center">3</td>
+      <td align="center">0,309</td>
+      <td align="center">−0,277</td>
+      <td align="center">0,042</td>
+      <td align="center">−0,447</td>
+      <td align="center">0,072</td>
+      <td align="center">−0,408</td>
+    </tr>
+    <tr>
+      <td align="center">4</td>
+      <td align="center"><b>−1,475</b></td>
+      <td align="center"><b>−1,220</b></td>
+      <td align="center"><b>−1,539</b></td>
+      <td align="center">−0,740</td>
+      <td align="center"><b>1,251</b></td>
+      <td align="center">−0,535</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 **Keanggotaan kluster**
 
-| Kluster | Anggota | Kabupaten/Kota |
-| ------- | ------- | -------------- |
-| 1 – Sentra Industri dan Metropolitan | 5 | Kab. Pasuruan, Kab. Sidoarjo, Kab. Mojokerto, Kab. Gresik, Kota Surabaya |
-| 2 – Perkotaan Maju | 8 | Kota Kediri, Blitar, Malang, Probolinggo, Pasuruan, Mojokerto, Madiun, Batu |
-| 3 – Agraris dan Penyangga Menengah | 17 | Kab. Pacitan, Ponorogo, Trenggalek, Tulungagung, Blitar, Kediri, Malang, Lumajang, Banyuwangi, Jombang, Nganjuk, Madiun, Magetan, Ngawi, Bojonegoro, Tuban, Lamongan |
-| 4 – Prioritas Pengentasan Kemiskinan | 8 | Kab. Jember, Bondowoso, Situbondo, Probolinggo, Bangkalan, Sampang, Pamekasan, Sumenep |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Kluster</th>
+      <th align="center">Anggota</th>
+      <th align="center">Kabupaten/Kota</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">1 – Sentra Industri dan Metropolitan</td>
+      <td align="center">5</td>
+      <td align="left">Kab. Pasuruan, Kab. Sidoarjo, Kab. Mojokerto, Kab. Gresik, Kota Surabaya</td>
+    </tr>
+    <tr>
+      <td align="center">2 – Perkotaan Maju</td>
+      <td align="center">8</td>
+      <td align="left">Kota Kediri, Blitar, Malang, Probolinggo, Pasuruan, Mojokerto, Madiun, Batu</td>
+    </tr>
+    <tr>
+      <td align="center">3 – Agraris dan Penyangga Menengah</td>
+      <td align="center">17</td>
+      <td align="left">Kab. Pacitan, Ponorogo, Trenggalek, Tulungagung, Blitar, Kediri, Malang, Lumajang, Banyuwangi, Jombang, Nganjuk, Madiun, Magetan, Ngawi, Bojonegoro, Tuban, Lamongan</td>
+    </tr>
+    <tr>
+      <td align="center">4 – Prioritas Pengentasan Kemiskinan</td>
+      <td align="center">8</td>
+      <td align="left">Kab. Jember, Bondowoso, Situbondo, Probolinggo, Bangkalan, Sampang, Pamekasan, Sumenep</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ### 3. Peta Kluster
 
@@ -258,12 +708,36 @@ K-Means dijalankan pada data terstandarisasi dengan `K = 4`, `nstart = 50`, dan 
 <img src="Image/05_Peta_Kluster_KMeans.png" alt="Peta kluster sosial ekonomi Jawa Timur" width="75%">
 </div>
 
-| Warna | Kluster |
-| ----- | ------- |
-| 🟦 Biru muda | Kluster 1 – Sentra Industri |
-| 🟩 Hijau | Kluster 2 – Perkotaan Maju |
-| 🟨 Kuning | Kluster 3 – Agraris Menengah |
-| 🟥 Merah | Kluster 4 – Prioritas Kemiskinan |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Warna</th>
+      <th align="center">Kluster</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">🟦 Biru muda</td>
+      <td align="center">Kluster 1 – Sentra Industri</td>
+    </tr>
+    <tr>
+      <td align="center">🟩 Hijau</td>
+      <td align="center">Kluster 2 – Perkotaan Maju</td>
+    </tr>
+    <tr>
+      <td align="center">🟨 Kuning</td>
+      <td align="center">Kluster 3 – Agraris Menengah</td>
+    </tr>
+    <tr>
+      <td align="center">🟥 Merah</td>
+      <td align="center">Kluster 4 – Prioritas Kemiskinan</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 Terlihat **aglomerasi geografis** yang jelas: Kluster 1 membentuk koridor metropolitan Gerbangkertosusila; Kluster 2 berupa kantong perkotaan di tengah wilayah agraris; Kluster 3 mendominasi barat, tengah, dan selatan; sedangkan Kluster 4 terkonsentrasi di **seluruh Pulau Madura** dan **Tapal Kuda bagian timur** (Probolinggo, Situbondo, Bondowoso, Jember).
 
@@ -303,12 +777,66 @@ $$J(C_k, C_m^{(b)}) = \frac{|C_k \cap C_m^{(b)}|}{|C_k \cup C_m^{(b)}|}$$
 <img src="Image/07_Jaccard_per_Kluster.png" alt="Distribusi indeks Jaccard tiap kluster" width="75%">
 </div>
 
-| Kluster | Mean | Median | SD | Min | Max | Prop. ≥ 0,75 | Kategori |
-| ------- | ---- | ------ | -- | --- | --- | ------------ | -------- |
-| 1 – Sentra Industri | 0,7527 | 0,7500 | 0,2719 | 0,0000 | 1,0000 | 59,3% | 🟡 Stabil |
-| 2 – Perkotaan Maju | 0,8246 | 0,8571 | 0,1974 | 0,1429 | 1,0000 | 71,1% | 🟡 Stabil |
-| 3 – Agraris Menengah | 0,9335 | 1,0000 | 0,0946 | 0,4000 | 1,0000 | 95,9% | 🟢 Sangat Stabil |
-| 4 – Prioritas Kemiskinan | 0,9516 | 1,0000 | 0,1340 | 0,0769 | 1,0000 | 94,0% | 🟢 Sangat Stabil |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Kluster</th>
+      <th align="center">Mean</th>
+      <th align="center">Median</th>
+      <th align="center">SD</th>
+      <th align="center">Min</th>
+      <th align="center">Max</th>
+      <th align="center">Prop. ≥ 0,75</th>
+      <th align="center">Kategori</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">1 – Sentra Industri</td>
+      <td align="center">0,7527</td>
+      <td align="center">0,7500</td>
+      <td align="center">0,2719</td>
+      <td align="center">0,0000</td>
+      <td align="center">1,0000</td>
+      <td align="center">59,3%</td>
+      <td align="center">🟡 Stabil</td>
+    </tr>
+    <tr>
+      <td align="center">2 – Perkotaan Maju</td>
+      <td align="center">0,8246</td>
+      <td align="center">0,8571</td>
+      <td align="center">0,1974</td>
+      <td align="center">0,1429</td>
+      <td align="center">1,0000</td>
+      <td align="center">71,1%</td>
+      <td align="center">🟡 Stabil</td>
+    </tr>
+    <tr>
+      <td align="center">3 – Agraris Menengah</td>
+      <td align="center">0,9335</td>
+      <td align="center">1,0000</td>
+      <td align="center">0,0946</td>
+      <td align="center">0,4000</td>
+      <td align="center">1,0000</td>
+      <td align="center">95,9%</td>
+      <td align="center">🟢 Sangat Stabil</td>
+    </tr>
+    <tr>
+      <td align="center">4 – Prioritas Kemiskinan</td>
+      <td align="center">0,9516</td>
+      <td align="center">1,0000</td>
+      <td align="center">0,1340</td>
+      <td align="center">0,0769</td>
+      <td align="center">1,0000</td>
+      <td align="center">94,0%</td>
+      <td align="center">🟢 Sangat Stabil</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 Kluster 3 dan 4 paling tangguh. Kluster 1 paling bervariasi (SD 0,2719), kemungkinan karena anggotanya sedikit (5 wilayah) dan sensitif terhadap wilayah perbatasan saat resampling.
 
@@ -318,11 +846,48 @@ Kluster 3 dan 4 paling tangguh. Kluster 1 paling bervariasi (SD 0,2719), kemungk
 <img src="Image/08_Distribusi_ARI_FMI.png" alt="Distribusi ARI dan FMI bootstrap" width="80%">
 </div>
 
-| Metrik | Mean | Median | SD | CI 95% Bawah | CI 95% Atas |
-| ------ | ---- | ------ | -- | ------------ | ----------- |
-| Adjusted Rand Index (ARI) | **0,8719** | 0,8902 | 0,1366 | 0,5161 | 1,0000 |
-| Fowlkes-Mallows Index (FMI) | **0,9107** | 0,9237 | 0,0954 | 0,6616 | 1,0000 |
-| Variation of Information (VI) | **0,2630** | 0,2339 | 0,2547 | 0,0000 | 0,8602 |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Metrik</th>
+      <th align="center">Mean</th>
+      <th align="center">Median</th>
+      <th align="center">SD</th>
+      <th align="center">CI 95% Bawah</th>
+      <th align="center">CI 95% Atas</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Adjusted Rand Index (ARI)</td>
+      <td align="center"><b>0,8719</b></td>
+      <td align="center">0,8902</td>
+      <td align="center">0,1366</td>
+      <td align="center">0,5161</td>
+      <td align="center">1,0000</td>
+    </tr>
+    <tr>
+      <td align="center">Fowlkes-Mallows Index (FMI)</td>
+      <td align="center"><b>0,9107</b></td>
+      <td align="center">0,9237</td>
+      <td align="center">0,0954</td>
+      <td align="center">0,6616</td>
+      <td align="center">1,0000</td>
+    </tr>
+    <tr>
+      <td align="center">Variation of Information (VI)</td>
+      <td align="center"><b>0,2630</b></td>
+      <td align="center">0,2339</td>
+      <td align="center">0,2547</td>
+      <td align="center">0,0000</td>
+      <td align="center">0,8602</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 Partisi K-Means dengan K = 4 memiliki **stabilitas global yang tinggi**: ARI dan FMI mendekati 1, sedangkan VI rendah (semakin kecil semakin konsisten). Histogram menunjukkan banyak replikasi berada tepat di nilai 1,0 (partisi identik dengan data asli).
 
@@ -334,18 +899,82 @@ Partisi K-Means dengan K = 4 memiliki **stabilitas global yang tinggi**: ARI dan
 
 **Sepuluh wilayah dengan stabilitas terendah**
 
-| Kabupaten/Kota | Kluster asli | Stabilitas | Kategori |
-| -------------- | ------------ | ---------- | -------- |
-| Kota Probolinggo | 2 | 55,3% | 🔴 Wilayah perbatasan (< 75%) |
-| Kab. Pasuruan | 1 | 68,0% | 🔴 Wilayah perbatasan (< 75%) |
-| Kota Surabaya | 1 | 72,8% | 🔴 Wilayah perbatasan (< 75%) |
-| Kab. Sidoarjo | 1 | 78,5% | 🟡 Cukup stabil (75–89%) |
-| Kab. Sumenep | 4 | 85,7% | 🟡 Cukup stabil (75–89%) |
-| Kota Pasuruan | 2 | 88,5% | 🟡 Cukup stabil (75–89%) |
-| Kab. Tulungagung | 3 | 92,0% | 🟢 Sangat konsisten (≥ 90%) |
-| Kab. Mojokerto | 1 | 93,5% | 🟢 Sangat konsisten (≥ 90%) |
-| Kab. Malang | 3 | 93,9% | 🟢 Sangat konsisten (≥ 90%) |
-| Kab. Jombang | 3 | 94,5% | 🟢 Sangat konsisten (≥ 90%) |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Kabupaten/Kota</th>
+      <th align="center">Kluster asli</th>
+      <th align="center">Stabilitas</th>
+      <th align="center">Kategori</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Kota Probolinggo</td>
+      <td align="center">2</td>
+      <td align="center">55,3%</td>
+      <td align="center">🔴 Wilayah perbatasan (< 75%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kab. Pasuruan</td>
+      <td align="center">1</td>
+      <td align="center">68,0%</td>
+      <td align="center">🔴 Wilayah perbatasan (< 75%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kota Surabaya</td>
+      <td align="center">1</td>
+      <td align="center">72,8%</td>
+      <td align="center">🔴 Wilayah perbatasan (< 75%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kab. Sidoarjo</td>
+      <td align="center">1</td>
+      <td align="center">78,5%</td>
+      <td align="center">🟡 Cukup stabil (75–89%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kab. Sumenep</td>
+      <td align="center">4</td>
+      <td align="center">85,7%</td>
+      <td align="center">🟡 Cukup stabil (75–89%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kota Pasuruan</td>
+      <td align="center">2</td>
+      <td align="center">88,5%</td>
+      <td align="center">🟡 Cukup stabil (75–89%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kab. Tulungagung</td>
+      <td align="center">3</td>
+      <td align="center">92,0%</td>
+      <td align="center">🟢 Sangat konsisten (≥ 90%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kab. Mojokerto</td>
+      <td align="center">1</td>
+      <td align="center">93,5%</td>
+      <td align="center">🟢 Sangat konsisten (≥ 90%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kab. Malang</td>
+      <td align="center">3</td>
+      <td align="center">93,9%</td>
+      <td align="center">🟢 Sangat konsisten (≥ 90%)</td>
+    </tr>
+    <tr>
+      <td align="center">Kab. Jombang</td>
+      <td align="center">3</td>
+      <td align="center">94,5%</td>
+      <td align="center">🟢 Sangat konsisten (≥ 90%)</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 - **32 dari 38** wilayah (84,2%) sangat konsisten (≥ 90%), **3** wilayah cukup stabil, dan **3** wilayah berada di bawah 75%.
 - **Kota Probolinggo** berjarak 1,64 ke *centroid* Kluster 2 dan 1,96 ke Kluster 3; **Kab. Pasuruan** berjarak 2,46 ke Kluster 1 dan 2,98 ke Kluster 3. Karakter hibrida ini membuat keanggotaannya mudah berpindah ketika komposisi sampel berubah.
@@ -427,11 +1056,32 @@ install.packages(c("tidyverse", "cluster", "factoextra", "mclust",
 
 # 👥 **Tim Penyusun**
 
-| Nama | NIM |
-| ---- | --- |
-| Kandi Dwi Pratiwi | X1005261004 |
-| Zaid Faidhu Rabbani | M0501261087 |
-| Nadira Desiana Noviyanti M. | M0501261043 |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Nama</th>
+      <th align="center">NIM</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">Kandi Dwi Pratiwi</td>
+      <td align="center">X1005261004</td>
+    </tr>
+    <tr>
+      <td align="center">Zaid Faidhu Rabbani</td>
+      <td align="center">M0501261087</td>
+    </tr>
+    <tr>
+      <td align="center">Nadira Desiana Noviyanti M.</td>
+      <td align="center">M0501261043</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 Sekolah Pascasarjana, Program Studi Statistika dan Sains Data, Institut Pertanian Bogor, 2026.
 
