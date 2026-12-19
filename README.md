@@ -3,10 +3,6 @@
 <!-- Gambar Sampul / Banner -->
 <img src="Image/Sampul Mini Project Kelompok 12.png" alt="Cover Project" width="100%">
 
-# Mini Project Pemrograman Statistika - Kelompok 12
-
-### Evaluasi Stabilitas Hasil Clustering K-Means Menggunakan Resampling Bootstrap pada Pengelompokan Kabupaten/Kota di Provinsi Jawa Timur Berdasarkan Indikator Sosial Ekonomi Tahun 2023
-
 [![R Version](https://img.shields.io/badge/R-4.3%2B-276DC3?style=for-the-badge&logo=r&logoColor=white)](https://www.r-project.org/)
 [![Quarto](https://img.shields.io/badge/Quarto-Document-75AADB?style=for-the-badge&logo=quarto&logoColor=white)](https://quarto.org/)
 [![Topic](https://img.shields.io/badge/Data_Mining-Clustering-darkgreen?style=for-the-badge)](https://github.com/)
