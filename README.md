@@ -2,7 +2,7 @@
 <div align="center">
 
 <!-- Gambar Sampul / Banner -->
-<img src="cover.jpg" alt="Cover Project" width="100%">
+<img src="Sampul Mini Project Kelompok 12.png" alt="Cover Project" width="100%">
 
 # Mini Project Pemrograman Statistika - Kelompok 12
 
