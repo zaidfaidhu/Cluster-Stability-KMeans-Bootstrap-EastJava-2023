@@ -59,10 +59,13 @@ Kemiskinan masih menjadi persoalan sosial ekonomi di Indonesia. Jawa Timur, seba
 
 ---
 
-# 🎯 **Tujuan Penelitian**
-
+# 🎯 **Tujuan dan Manfaat Penelitian**
+Adapun tujuan penelitian sebagai berikut.
 1️⃣ **Mengelompokkan** kabupaten/kota di Jawa Timur berdasarkan indikator sosial ekonomi menggunakan **K-Means**.  
 2️⃣ **Mengevaluasi kestabilan** hasil pengelompokan menggunakan **resampling bootstrap**.
+
+Untuk manfaat penelitian sebagai berikut.
+Penelitian ini memberi gambaran pengelompokan kabupaten/kota di Jawa Timur berdasarkan kondisi sosial ekonomi **sekaligus tingkat keandalannya**. Informasi kestabilan per wilayah membantu pengambil kebijakan membedakan wilayah yang pasti masuk suatu kelompok dari wilayah perbatasan yang perlu penanganan hibrida, sehingga program pembangunan dapat lebih tepat sasaran.
 
 ---
 
@@ -1002,57 +1005,6 @@ Partisi K-Means dengan K = 4 memiliki **stabilitas global yang tinggi**: ARI dan
 
 ---
 
-# 💎 **Manfaat Penelitian**
-
-Penelitian ini memberi gambaran pengelompokan kabupaten/kota di Jawa Timur berdasarkan kondisi sosial ekonomi **sekaligus tingkat keandalannya**. Informasi kestabilan per wilayah membantu pengambil kebijakan membedakan wilayah yang pasti masuk suatu kelompok dari wilayah perbatasan yang perlu penanganan hibrida, sehingga program pembangunan dapat lebih tepat sasaran.
-
----
-
-# 📁 **Struktur Repositori**
-
-```text
-.
-├── Data/                                  # Data BPS Jawa Timur 2023 (38 kab/kota, 6 indikator)
-├── Image/                                 # Visualisasi hasil analisis (Gambar 1–9 pada README ini)
-│   ├── 01_Mahalanobis_Outlier.png
-│   ├── 02_Distribusi_Indikator.png
-│   ├── 03_Matriks_Korelasi.png
-│   ├── 04_Penentuan_K_Optimal.png
-│   ├── 05_Peta_Kluster_KMeans.png
-│   ├── 06_Silhouette_PCA.png
-│   ├── 07_Jaccard_per_Kluster.png
-│   ├── 08_Distribusi_ARI_FMI.png
-│   └── 09_Stabilitas_per_Wilayah.png
-├── Source Code/                           # Kode R / Quarto (.qmd)
-├── Sampul Mini Project Kelompok 12.png    # Banner
-├── Laporan_Mini_Project_Kelompok_12.pdf   # Laporan lengkap
-└── README.md
-```
-
----
-
-# 🚀 **Langkah Instalasi dan Penggunaan**
-
-**Prasyarat:** [R](https://www.r-project.org/) ≥ 4.3, [Quarto](https://quarto.org/), dan RStudio (disarankan).
-
-```bash
-# 1. Clone repositori
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
-
-# 2. Render dokumen Quarto
-quarto render "Source Code/<nama-file>.qmd"
-```
-
-```r
-# 3. Paket R (sesuaikan dengan library() pada kode Anda)
-install.packages(c("tidyverse", "cluster", "factoextra", "mclust",
-                   "fpc", "car", "hopkins", "corrplot", "sf"))
-```
-
-**Reproduksibilitas:** K-Means awal memakai `set.seed(123)`, `nstart = 50`; Gap Statistic memakai B = 500; simulasi bootstrap memakai `set.seed(2026)`, B = 1.000, K = 4, `nstart = 50`.
-
----
 
 # 👥 **Tim Penyusun**
 
@@ -1098,5 +1050,3 @@ Sekolah Pascasarjana, Program Studi Statistika dan Sains Data, Institut Pertania
 - Mulyana, A. A., Juwita, A. R., Siregar, A. M., & Fauzi, A. (2024). Penerapan Algoritma K-Means Clustering dan Hierarchical Clustering dalam Mengelompokkan Data Pengangguran di Karawang. *Jurnal Algoritma, 21*(2), 209–220.
 - Tibshirani, R., Walther, G., & Hastie, T. (2001). Estimating the number of clusters in a data set via the gap statistic. *JRSS Series B, 63*(2), 411–423.
 - Yu, H., Chapman, B., DiFlorio, A., Eischen, E., Gotz, D., Jacob, M., & Blair, R. H. (2019). Bootstrapping estimates of stability for clusters, observations and model selection. *Computational Statistics, 34*(1), 349–372.
-
-> Daftar pustaka lengkap tersedia pada `Laporan_Mini_Project_Kelompok_12.pdf`.
