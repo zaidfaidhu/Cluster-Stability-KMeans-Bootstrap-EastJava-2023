@@ -65,12 +65,3 @@ Data yang digunakan bersumber dari **Badan Pusat Statistik (BPS) Provinsi Jawa T
 
 ## ⚙️ Metodologi
 Alur analisis yang diterapkan dalam proyek ini:
-```mermaid
-graph TD
-    A[Pengumpulan Data BPS Jatim 2023] --> B[Pra-pemrosesan & Standardisasi Z-score]
-    B --> C[Penentuan Jumlah Klaster Optimal - Elbow / Silhouette]
-    C --> D[Clustering K-Means Baseline]
-    D --> E[Resampling Bootstrap - B Iterasi]
-    E --> F[K-Means pada Sampel Bootstrap]
-    F --> G[Evaluasi Stabilitas - Jaccard Similarity / Consensus Matrix]
-    G --> H[Interpretasi Profil Klaster & Rekomendasi]
