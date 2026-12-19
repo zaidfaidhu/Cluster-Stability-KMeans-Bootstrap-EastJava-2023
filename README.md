@@ -46,20 +46,20 @@ Melalui metode **Resampling Bootstrap**, penelitian ini mengevaluasi seberapa st
 ---
 
 ## 🎯 Tujuan Penelitian
-1. Mengelompokkan 38 Kabupaten/Kota di Provinsi Jawa Timur berdasarkan indikator sosial ekonomi tahun 2023 menggunakan K-Means.
-2. Mengevaluasi stabilitas hasil klasterisasi menggunakan teknik resampling Bootstrap (misalnya Jaccard Index / Adjusted Rand Index).
-3. Mengidentifikasi karakteristik unik masing-masing klaster untuk rekomendasi kebijakan regional.
+1. Mengelompokkan kabupaten/kota di Jawa Timur berdasarkan indikator sosial ekonomi.
+2. Mengevaluasi kestabilan hasil pengelompokan menggunakan resampling bootstrap.
+
 
 ---
 
 ## 📊 Dataset & Indikator
 Data yang digunakan bersumber dari **Badan Pusat Statistik (BPS) Provinsi Jawa Timur 2023** yang mencakup 38 Kabupaten/Kota dengan indikator:
-* **X1**: Indeks Pembangunan Manusia (IPM)
-* **X2**: Tingkat Pengangguran Terbuka (TPT) (%)
-* **X3**: Persentase Penduduk Miskin (%)
-* **X4**: PDRB per Kapita (Rupiah)
-* **X5**: Angka Harapan Hidup (AHH) (Tahun)
-* **X6**: Rata-rata Lama Sekolah (RLS) (Tahun)
+* **X1**: Angka Harapan Hidup (AHH)
+* **X2**: Rata-rata Lama Sekolah (RLS) (Tahun)
+* **X3**: Angka Melek Huruf (AMH)
+* **X4**: Pengeluaran Perkapita Makanan dan Non-Makanan (Rupiah)
+* **X5**: Persentase Penduduk Miskin (%)
+* **X6**: Upah Minimum Kabupaten/Kota (Rupiah)
 
 ---
 
