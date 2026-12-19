@@ -1019,8 +1019,6 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 
 </div>
 
-Sekolah Pascasarjana, Program Studi Statistika dan Sains Data, Institut Pertanian Bogor, 2026.
-
 ---
 
 # 📚 **Referensi**
