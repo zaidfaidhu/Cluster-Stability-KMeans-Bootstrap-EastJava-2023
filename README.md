@@ -232,7 +232,7 @@ Kriteria kestabilan Jaccard (Hennig, 2007): **sangat stabil** (≥ 0,85), **stab
 </div>
 
 <div align="center">
-<img src="Image/Gambar 1.png" alt="Outlier Multivariat Mahalanobis" width="75%">
+<img src="Image/Gambar1.png" alt="Outlier Multivariat Mahalanobis" width="75%">
 </div>
 
 Secara multivariat hanya **Kabupaten Sumenep** yang melampaui batas kritis (D² = 21,38 > 14,45), karena kombinasi RLS rendah (6,34 tahun) dan kemiskinan tinggi (18,70%) dengan pengeluaran per kapita yang relatif tinggi (Rp1.686.980). **Seluruh pencilan tetap dipertahankan** karena mencerminkan kesenjangan riil antarwilayah. Dampaknya terhadap kekokohan kluster dievaluasi pada tahap bootstrap.
@@ -336,7 +336,7 @@ Ketimpangan paling menonjol pada dimensi kemiskinan dan ekonomi: persentase pend
 ### Distribusi dan Sebaran Data
 
 <div align="center">
-<img src="Image/Gambar 2.png" alt="Distribusi dan sebaran enam indikator" width="80%">
+<img src="Image/Gambar2.png" alt="Distribusi dan sebaran enam indikator" width="80%">
 </div>
 
 Koefisien kemencengan: AHH (−0,90; ke kiri), RLS (0,31; relatif simetris), AMH (−0,79; ke kiri), Pengeluaran (0,99; ke kanan), % Miskin (0,70; ke kanan), UMK (1,55; ke kanan). Sebanyak 76,3% wilayah memiliki AHH di atas 71 tahun dan 81,6% memiliki AMH di atas 90%, tetapi ekor kiri masih ditempati Bondowoso, Probolinggo, dan Pamekasan (AHH terendah) serta Sampang, Situbondo, dan Probolinggo (AMH terendah). Pada UMK, 73,7% wilayah berada di Rp2,8 juta ke bawah, sedangkan lima wilayah industri berada di atas Rp4,5 juta.
@@ -344,7 +344,7 @@ Koefisien kemencengan: AHH (−0,90; ke kiri), RLS (0,31; relatif simetris), AMH
 ### Korelasi Antarindikator
 
 <div align="center">
-<img src="Image/Gambar 3.png" alt="Heatmap korelasi Pearson" width="60%">
+<img src="Image/Gambar3.png" alt="Heatmap korelasi Pearson" width="60%">
 </div>
 
 Hubungan antarindikator konsisten dengan teori pembangunan manusia:
@@ -474,7 +474,7 @@ $$Z_{ij} = \frac{X_{ij} - \bar{X}_j}{s_j}$$
 Dievaluasi pada K = 1–10 (`nstart = 50`) dengan tiga kriteria: Elbow (WSS), Average Silhouette Width, dan Gap Statistic (B = 500).
 
 <div align="center">
-<img src="Image/Gambar 4.png" alt="Penentuan jumlah kluster optimal" width="90%">
+<img src="Image/Gambar4.png" alt="Penentuan jumlah kluster optimal" width="90%">
 </div>
 
 <div align="center">
@@ -705,7 +705,7 @@ K-Means dijalankan pada data terstandarisasi dengan `K = 4`, `nstart = 50`, dan 
 ### 3. Peta Kluster
 
 <div align="center">
-<img src="Image/Gambar 5.png" alt="Peta kluster sosial ekonomi Jawa Timur" width="75%">
+<img src="Image/Gambar5.png" alt="Peta kluster sosial ekonomi Jawa Timur" width="75%">
 </div>
 
 <div align="center">
@@ -744,7 +744,7 @@ Terlihat **aglomerasi geografis** yang jelas: Kluster 1 membentuk koridor metrop
 ### 4. Validasi Internal Awal
 
 <div align="center">
-<img src="Image/Gambar 6.png" alt="Silhouette plot dan proyeksi PCA" width="90%">
+<img src="Image/Gambar6.png" alt="Silhouette plot dan proyeksi PCA" width="90%">
 </div>
 
 Rata-rata silhouette keseluruhan **0,3748**, termasuk struktur kelompok **lemah** menurut Kaufman dan Rousseeuw (1990). Silhouette per kluster: 0,1684 / 0,4088 / 0,4618 / 0,2848 (terkompak Kluster 3, terendah Kluster 1). Nilai terendah per wilayah dimiliki Kab. Pasuruan (−0,0153, bernilai negatif sehingga berada di perbatasan) dan Kab. Sumenep (0,0478). Dua komponen utama PCA menjelaskan **82,8%** keragaman (PC1 68,3%, PC2 14,4%) dan memperlihatkan beberapa wilayah transisi di dekat batas antarkluster.
@@ -774,7 +774,7 @@ $$J(C_k, C_m^{(b)}) = \frac{|C_k \cap C_m^{(b)}|}{|C_k \cup C_m^{(b)}|}$$
 ### 1. Kestabilan Tiap Kluster
 
 <div align="center">
-<img src="Image/Gambar 7.png" alt="Distribusi indeks Jaccard tiap kluster" width="75%">
+<img src="Image/Gambar7.png" alt="Distribusi indeks Jaccard tiap kluster" width="75%">
 </div>
 
 <div align="center">
@@ -843,7 +843,7 @@ Kluster 3 dan 4 paling tangguh. Kluster 1 paling bervariasi (SD 0,2719), kemungk
 ### 2. Kestabilan Keseluruhan
 
 <div align="center">
-<img src="Image/Gambar 8.png" alt="Distribusi ARI dan FMI bootstrap" width="80%">
+<img src="Image/Gambar8.png" alt="Distribusi ARI dan FMI bootstrap" width="80%">
 </div>
 
 <div align="center">
@@ -894,7 +894,7 @@ Partisi K-Means dengan K = 4 memiliki **stabilitas global yang tinggi**: ARI dan
 ### 3. Kestabilan Tiap Wilayah
 
 <div align="center">
-<img src="Image/Gambar 9.png" alt="Stabilitas keanggotaan 38 kabupaten/kota" width="80%">
+<img src="Image/Gambar9.png" alt="Stabilitas keanggotaan 38 kabupaten/kota" width="80%">
 </div>
 
 **Sepuluh wilayah dengan stabilitas terendah**
@@ -1000,59 +1000,6 @@ Partisi K-Means dengan K = 4 memiliki **stabilitas global yang tinggi**: ARI dan
 3. **Kluster Sentra Industri dan Perkotaan Maju:** diarahkan sebagai pusat pertumbuhan dan transfer tenaga kerja terampil ke wilayah penyangga, sambil menjaga keseimbangan biaya hidup dan upah.
 4. **Penelitian lanjutan:** bandingkan dengan Fuzzy C-Means atau Hierarchical Clustering untuk menangkap wilayah transisi secara lebih fleksibel, dan tambahkan variabel seperti PDRB sektoral, tingkat pengangguran terbuka, atau indikator infrastruktur.
 
----
-
-# 💎 **Manfaat Penelitian**
-
-Penelitian ini memberi gambaran pengelompokan kabupaten/kota di Jawa Timur berdasarkan kondisi sosial ekonomi **sekaligus tingkat keandalannya**. Informasi kestabilan per wilayah membantu pengambil kebijakan membedakan wilayah yang pasti masuk suatu kelompok dari wilayah perbatasan yang perlu penanganan hibrida, sehingga program pembangunan dapat lebih tepat sasaran.
-
----
-
-# 📁 **Struktur Repositori**
-
-```text
-.
-├── Data/                                  # Data BPS Jawa Timur 2023 (38 kab/kota, 6 indikator)
-├── Image/                                 # Visualisasi hasil analisis (Gambar 1–9 pada README ini)
-│   ├── 01_Mahalanobis_Outlier.png
-│   ├── 02_Distribusi_Indikator.png
-│   ├── 03_Matriks_Korelasi.png
-│   ├── 04_Penentuan_K_Optimal.png
-│   ├── 05_Peta_Kluster_KMeans.png
-│   ├── 06_Silhouette_PCA.png
-│   ├── 07_Jaccard_per_Kluster.png
-│   ├── 08_Distribusi_ARI_FMI.png
-│   └── 09_Stabilitas_per_Wilayah.png
-├── Source Code/                           # Kode R / Quarto (.qmd)
-├── Sampul Mini Project Kelompok 12.png    # Banner
-├── Laporan_Mini_Project_Kelompok_12.pdf   # Laporan lengkap
-└── README.md
-```
-
----
-
-# 🚀 **Langkah Instalasi dan Penggunaan**
-
-**Prasyarat:** [R](https://www.r-project.org/) ≥ 4.3, [Quarto](https://quarto.org/), dan RStudio (disarankan).
-
-```bash
-# 1. Clone repositori
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
-
-# 2. Render dokumen Quarto
-quarto render "Source Code/<nama-file>.qmd"
-```
-
-```r
-# 3. Paket R (sesuaikan dengan library() pada kode Anda)
-install.packages(c("tidyverse", "cluster", "factoextra", "mclust",
-                   "fpc", "car", "hopkins", "corrplot", "sf"))
-```
-
-**Reproduksibilitas:** K-Means awal memakai `set.seed(123)`, `nstart = 50`; Gap Statistic memakai B = 500; simulasi bootstrap memakai `set.seed(2026)`, B = 1.000, K = 4, `nstart = 50`.
-
----
 
 # 👥 **Tim Penyusun**
 
@@ -1098,5 +1045,3 @@ Sekolah Pascasarjana, Program Studi Statistika dan Sains Data, Institut Pertania
 - Mulyana, A. A., Juwita, A. R., Siregar, A. M., & Fauzi, A. (2024). Penerapan Algoritma K-Means Clustering dan Hierarchical Clustering dalam Mengelompokkan Data Pengangguran di Karawang. *Jurnal Algoritma, 21*(2), 209–220.
 - Tibshirani, R., Walther, G., & Hastie, T. (2001). Estimating the number of clusters in a data set via the gap statistic. *JRSS Series B, 63*(2), 411–423.
 - Yu, H., Chapman, B., DiFlorio, A., Eischen, E., Gotz, D., Jacob, M., & Blair, R. H. (2019). Bootstrapping estimates of stability for clusters, observations and model selection. *Computational Statistics, 34*(1), 349–372.
-
-> Daftar pustaka lengkap tersedia pada `Laporan_Mini_Project_Kelompok_12.pdf`.
