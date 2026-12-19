@@ -30,10 +30,7 @@ Repositori ini berisi proyek analisis klasterisasi K-Means dengan pendekatan Boo
 - [D. Klasterisasi K-Means](#d-klasterisasi-k-means)
 - [E. Resampling dengan Bootstrap](#e-resampling-dengan-bootstrap)
 - [F. Evaluasi Kestabilan Hasil Pengelompokan](#f-evaluasi-kestabilan-hasil-pengelompokan)
-- [Kesimpulan dan Saran](#-kesimpulan-dan-saran)
-- [Manfaat Penelitian](#-manfaat-penelitian)
-- [Struktur Repositori](#-struktur-repositori)
-- [Langkah Instalasi dan Penggunaan](#-langkah-instalasi-dan-penggunaan)
+- [Kesimpulan](#-kesimpulan)
 - [Tim Penyusun](#-tim-penyusun)
 - [Referensi](#-referensi)
 
@@ -982,7 +979,7 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 
 ---
 
-# ✅ **Kesimpulan dan Saran**
+# ✅ **Kesimpulan**
 
 ### Kesimpulan
 
