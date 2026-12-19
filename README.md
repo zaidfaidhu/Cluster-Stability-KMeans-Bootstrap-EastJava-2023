@@ -1,4 +1,3 @@
-# Mini-Project-Pemograman-Statistika-Kelompok-12
 <div align="center">
 
 <!-- Gambar Sampul / Banner -->
