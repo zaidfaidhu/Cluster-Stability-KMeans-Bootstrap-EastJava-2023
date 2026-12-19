@@ -64,3 +64,10 @@ Data yang digunakan bersumber dari **Badan Pusat Statistik (BPS) Provinsi Jawa T
 
 ## ⚙️ Metodologi
 Alur analisis yang diterapkan dalam proyek ini:
+1.	Persiapan data: pada tahapan ini dilakukan pemeriksaan data hilang dan data ganda serta identifikasi dan penangangan pencilan.
+2.	Eksplorasi data: tahapan ini berisi statistik deskriptif yang memuat ringkasan karakteristik data, distribusi dan sebaran data, serta korelasi antarindikator.
+3.	Prapemrosesan data dan uji kecenderungan kluster: tahapan ini mencakup uji multikolinearitas, standarisasi data, serta uji kecenderungan kluster menggunakan Statistik Hopkins dan Visualisasi Matriks Jarak (VAT) sebelum dilakukan pemodelan.
+4.	Klasterisasi dengan metode K-Means: tahapan ini mencakup penentuan jumlah kluster optimal, pembentukan dan profilisasi kluster, dan validasi internal awal menggunakan silhouette score. 
+5.	Resampling dengan bootstrap: tahapan ini mencakup rancangan simulasi, penanganan label switching, dan pengukuran kesesuaian.
+6.	Evaluasi kestabilan hasil pengelompokan: tahapan ini berisi pengecekan kestabilan tiap kluster, kestabilan keseluruhan, serta kestabilan tiap wilayah.
+
