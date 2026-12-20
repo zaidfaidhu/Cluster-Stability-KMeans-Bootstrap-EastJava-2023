@@ -65,7 +65,7 @@ Kemiskinan masih menjadi persoalan sosial ekonomi di Indonesia. Jawa Timur, seba
 
 ---
 
-# 📊 **Data dan Variabel**
+# 🗃️ **Data dan Variabel**
 
 <div align="center">
 
