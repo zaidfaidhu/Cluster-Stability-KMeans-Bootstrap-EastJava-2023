@@ -1076,6 +1076,7 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 
 ---
 <div align="justify">
+  
 # 📚 **Referensi**
 
 - Badan Pusat Statistik Provinsi Jawa Timur. (2024). *Provinsi Jawa Timur dalam Angka 2024 / Indikator Sosial Ekonomi Kabupaten/Kota Tahun 2023*.
@@ -1087,4 +1088,5 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 - Mulyana, A. A., Juwita, A. R., Siregar, A. M., & Fauzi, A. (2024). Penerapan Algoritma K-Means Clustering dan Hierarchical Clustering dalam Mengelompokkan Data Pengangguran di Karawang. *Jurnal Algoritma, 21*(2), 209–220.
 - Tibshirani, R., Walther, G., & Hastie, T. (2001). Estimating the number of clusters in a data set via the gap statistic. *JRSS Series B, 63*(2), 411–423.
 - Yu, H., Chapman, B., DiFlorio, A., Eischen, E., Gotz, D., Jacob, M., & Blair, R. H. (2019). Bootstrapping estimates of stability for clusters, observations and model selection. *Computational Statistics, 34*(1), 349–372.
+  
 </div>
