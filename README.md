@@ -196,9 +196,14 @@ Kriteria kestabilan Jaccard (Hennig, 2007): sangat stabil (≥ 0,85), stabil (0,
 
 ## A. Persiapan Data
 <div align="justify">
+  
 **Pemeriksaan data hilang dan ganda.** Tidak ditemukan nilai hilang (0 sel) maupun baris atau nama wilayah ganda (0), sehingga tidak diperlukan imputasi atau penghapusan observasi. Seluruh 38 baris adalah wilayah administratif unik.
+
+**Identifikasi pencilan.** Dua pendekatan dipakai: 
+(1) univariat dengan aturan IQR 
+(2) multivariat dengan jarak Mahalanobis kuadrat (batas kritis χ²₀,₉₇₅;₆ = 14,45).
+
 </div>
-**Identifikasi pencilan.** Dua pendekatan dipakai: (1) univariat dengan aturan IQR dan (2) multivariat dengan jarak Mahalanobis kuadrat (batas kritis χ²₀,₉₇₅;₆ = 14,45).
 
 <div align="center">
 
