@@ -24,6 +24,7 @@ Repositori ini berisi proyek analisis klasterisasi K-Means dengan pendekatan Boo
 - [Tujuan Penelitian](#-tujuan-penelitian)
 - [Data dan Variabel](#-data-dan-variabel)
 - [Metodologi Penelitian](#️-metodologi-penelitian)
+- [Hasil dan Pembahasan](#️-hasil-dan-pembahasan)
 - [A. Persiapan Data](#a-persiapan-data)
 - [B. Statistik Deskriptif dan Eksplorasi Data](#b-statistik-deskriptif-dan-eksplorasi-data)
 - [C. Prapemrosesan dan Uji Kecenderungan Kluster](#c-prapemrosesan-dan-uji-kecenderungan-kluster)
@@ -161,6 +162,7 @@ flowchart LR
 
 6. **Evaluasi kestabilan:** kestabilan tiap kluster, keseluruhan, dan tiap wilayah.
 </div>
+
 **Ringkasan metode**
 
 <div align="center">
@@ -198,7 +200,10 @@ Kriteria kestabilan Jaccard (Hennig, 2007): sangat stabil (≥ 0,85), stabil (0,
 
 ---
 
+# 📊 **Hasil dan Pembahasan**
+
 ## A. Persiapan Data
+
 <div align="justify">
   
 **Pemeriksaan data hilang dan ganda.** Tidak ditemukan nilai hilang (0 sel) maupun baris atau nama wilayah ganda (0), sehingga tidak diperlukan imputasi atau penghapusan observasi. Seluruh 38 baris adalah wilayah administratif unik.
