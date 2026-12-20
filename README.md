@@ -145,11 +145,21 @@ flowchart LR
 ```
 <div align="justify">
 1. **Persiapan data:** 
+
 Pemeriksaan data hilang dan data ganda serta identifikasi dan penanganan pencilan.
+
 2. **Eksplorasi data:** statistik deskriptif, distribusi dan sebaran data, serta korelasi antarindikator.
+
+
 3. **Prapemrosesan dan uji kecenderungan kluster:** uji multikolinearitas (VIF), standarisasi data (Z-score), serta uji kecenderungan kluster dengan Statistik Hopkins.
+
+
 4. **Klasterisasi K-Means:** penentuan jumlah kluster optimal (Elbow, Silhouette, Gap Statistic), pembentukan dan profilisasi kluster, validasi internal awal dengan silhouette.
+
+
 5. **Resampling bootstrap:** rancangan simulasi, penanganan *label switching*, dan pengukuran kesesuaian (ARI, FMI, VI).
+
+
 6. **Evaluasi kestabilan:** kestabilan tiap kluster, keseluruhan, dan tiap wilayah.
 </div>
 **Ringkasan metode**
