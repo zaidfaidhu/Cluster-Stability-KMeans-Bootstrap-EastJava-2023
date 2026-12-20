@@ -37,9 +37,13 @@ Repositori ini berisi proyek analisis klasterisasi K-Means dengan pendekatan Boo
 ---
 
 # 📖 **Pendahuluan**
+
 <div align="justify">
+  
 Proyek ini mengelompokkan **38 kabupaten/kota di Provinsi Jawa Timur** berdasarkan **enam indikator sosial ekonomi tahun 2023** menggunakan metode ***K-Means***, kemudian **mengevaluasi kestabilan hasil pengelompokan** tersebut dengan ***resampling bootstrap*** (B = 1.000). Hasilnya menunjukkan wilayah mana yang konsisten berada pada kelompoknya dan wilayah mana yang berada di perbatasan antarkluster.
+
 </div>
+
 ---
 
 # 💡 **Latar Belakang**
