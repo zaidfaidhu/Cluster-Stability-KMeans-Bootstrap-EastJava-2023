@@ -31,8 +31,8 @@ Repositori ini berisi proyek analisis klasterisasi K-Means dengan pendekatan Boo
 - [E. Resampling dengan Bootstrap](#e-resampling-dengan-bootstrap)
 - [F. Evaluasi Kestabilan Hasil Pengelompokan](#f-evaluasi-kestabilan-hasil-pengelompokan)
 - [Kesimpulan](#-kesimpulan)
-- [Tim Penyusun](#-tim-penyusun)
 - [Referensi](#-referensi)
+- [Tim Penyusun](#-tim-penyusun)
 
 ---
 
@@ -1045,6 +1045,24 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 
 </div>
 
+---
+<div align="justify">
+  
+# 📚 **Referensi**
+
+- Badan Pusat Statistik Provinsi Jawa Timur. (2024). *Provinsi Jawa Timur dalam Angka 2024 / Indikator Sosial Ekonomi Kabupaten/Kota Tahun 2023*.
+- Binhimd, S. M., & Kalantan, Z. I. (2023). Bootstrap approach for clustering method with applications. *International Journal of Advanced and Applied Sciences, 10*(3), 189–195.
+- Chacón, J. E. (2021). A close-up comparison of the misclassification error distance and the adjusted Rand index for external clustering evaluation. *British Journal of Mathematical and Statistical Psychology, 74*(2), 203–231.
+- Hennig, C. (2007). Cluster-wise assessment of cluster stability. *Computational Statistics & Data Analysis, 52*(1), 258–271.
+- Hubert, L., & Arabie, P. (1985). Comparing partitions. *Journal of Classification, 2*(1), 193–218.
+- Kaufman, L., & Rousseeuw, P. J. (2009). *Finding Groups in Data: An Introduction to Cluster Analysis*. Wiley.
+- Mulyana, A. A., Juwita, A. R., Siregar, A. M., & Fauzi, A. (2024). Penerapan Algoritma K-Means Clustering dan Hierarchical Clustering dalam Mengelompokkan Data Pengangguran di Karawang. *Jurnal Algoritma, 21*(2), 209–220.
+- Tibshirani, R., Walther, G., & Hastie, T. (2001). Estimating the number of clusters in a data set via the gap statistic. *JRSS Series B, 63*(2), 411–423.
+- Yu, H., Chapman, B., DiFlorio, A., Eischen, E., Gotz, D., Jacob, M., & Blair, R. H. (2019). Bootstrapping estimates of stability for clusters, observations and model selection. *Computational Statistics, 34*(1), 349–372.
+  
+</div>
+
+---
 # 👥 **Tim Penyusun**
 
 <div align="center">
@@ -1072,21 +1090,4 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
   </tbody>
 </table>
 
-</div>
-
----
-<div align="justify">
-  
-# 📚 **Referensi**
-
-- Badan Pusat Statistik Provinsi Jawa Timur. (2024). *Provinsi Jawa Timur dalam Angka 2024 / Indikator Sosial Ekonomi Kabupaten/Kota Tahun 2023*.
-- Binhimd, S. M., & Kalantan, Z. I. (2023). Bootstrap approach for clustering method with applications. *International Journal of Advanced and Applied Sciences, 10*(3), 189–195.
-- Chacón, J. E. (2021). A close-up comparison of the misclassification error distance and the adjusted Rand index for external clustering evaluation. *British Journal of Mathematical and Statistical Psychology, 74*(2), 203–231.
-- Hennig, C. (2007). Cluster-wise assessment of cluster stability. *Computational Statistics & Data Analysis, 52*(1), 258–271.
-- Hubert, L., & Arabie, P. (1985). Comparing partitions. *Journal of Classification, 2*(1), 193–218.
-- Kaufman, L., & Rousseeuw, P. J. (2009). *Finding Groups in Data: An Introduction to Cluster Analysis*. Wiley.
-- Mulyana, A. A., Juwita, A. R., Siregar, A. M., & Fauzi, A. (2024). Penerapan Algoritma K-Means Clustering dan Hierarchical Clustering dalam Mengelompokkan Data Pengangguran di Karawang. *Jurnal Algoritma, 21*(2), 209–220.
-- Tibshirani, R., Walther, G., & Hastie, T. (2001). Estimating the number of clusters in a data set via the gap statistic. *JRSS Series B, 63*(2), 411–423.
-- Yu, H., Chapman, B., DiFlorio, A., Eischen, E., Gotz, D., Jacob, M., & Blair, R. H. (2019). Bootstrapping estimates of stability for clusters, observations and model selection. *Computational Statistics, 34*(1), 349–372.
-  
 </div>
