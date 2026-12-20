@@ -46,6 +46,7 @@ Proyek ini mengelompokkan **38 kabupaten/kota di Provinsi Jawa Timur** berdasark
 <div align="justify">
 Kemiskinan masih menjadi persoalan sosial ekonomi di Indonesia. Jawa Timur, sebagai provinsi dengan jumlah penduduk miskin terbesar, memperlihatkan perbedaan karakteristik kesehatan, pendidikan, dan ekonomi yang cukup lebar antarkabupaten/kota. Karena itu, kebijakan daerah tidak dapat diseragamkan dan membutuhkan pemetaan karakteristik wilayah.
 
+
 **Analisis klaster** digunakan untuk mengelompokkan wilayah yang mirip. Salah satu metodenya, **K-Means**, membentuk kelompok berdasarkan kedekatan jarak ke pusat kelompok (*centroid*). Namun hasilnya dapat berubah bila data atau sampel yang digunakan berbeda. Oleh karena itu, hasil pengelompokan perlu diuji kestabilannya.
 
 **Bootstrap** (pengambilan sampel ulang dengan pengembalian) digunakan untuk menjawab pertanyaan tersebut: *apakah keanggotaan kluster tetap konsisten ketika data diganggu (diresampling)?* Kestabilan diukur dengan indeks Jaccard (per kluster), *Adjusted Rand Index*/ARI, *Fowlkes-Mallows Index*/FMI, dan *Variation of Information*/VI (keseluruhan), serta proporsi konsistensi penempatan (per wilayah).
@@ -143,7 +144,8 @@ flowchart LR
     E --> F[Evaluasi Kestabilan<br/>kluster, global, wilayah]
 ```
 <div align="justify">
-1. **Persiapan data:** pemeriksaan data hilang dan data ganda serta identifikasi dan penanganan pencilan.
+1. **Persiapan data:** 
+Pemeriksaan data hilang dan data ganda serta identifikasi dan penanganan pencilan.
 2. **Eksplorasi data:** statistik deskriptif, distribusi dan sebaran data, serta korelasi antarindikator.
 3. **Prapemrosesan dan uji kecenderungan kluster:** uji multikolinearitas (VIF), standarisasi data (Z-score), serta uji kecenderungan kluster dengan Statistik Hopkins.
 4. **Klasterisasi K-Means:** penentuan jumlah kluster optimal (Elbow, Silhouette, Gap Statistic), pembentukan dan profilisasi kluster, validasi internal awal dengan silhouette.
