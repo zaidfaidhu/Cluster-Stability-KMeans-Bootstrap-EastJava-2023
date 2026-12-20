@@ -37,19 +37,19 @@ Repositori ini berisi proyek analisis klasterisasi K-Means dengan pendekatan Boo
 ---
 
 # 📖 **Pendahuluan**
-
+<div align="justify">
 Proyek ini mengelompokkan **38 kabupaten/kota di Provinsi Jawa Timur** berdasarkan **enam indikator sosial ekonomi tahun 2023** menggunakan metode ***K-Means***, kemudian **mengevaluasi kestabilan hasil pengelompokan** tersebut dengan ***resampling bootstrap*** (B = 1.000). Hasilnya menunjukkan wilayah mana yang konsisten berada pada kelompoknya dan wilayah mana yang berada di perbatasan antarkluster.
-
+</div>
 ---
 
 # 💡 **Latar Belakang**
-
+<div align="justify">
 Kemiskinan masih menjadi persoalan sosial ekonomi di Indonesia. Jawa Timur, sebagai provinsi dengan jumlah penduduk miskin terbesar, memperlihatkan perbedaan karakteristik kesehatan, pendidikan, dan ekonomi yang cukup lebar antarkabupaten/kota. Karena itu, kebijakan daerah tidak dapat diseragamkan dan membutuhkan pemetaan karakteristik wilayah.
 
 **Analisis klaster** digunakan untuk mengelompokkan wilayah yang mirip. Salah satu metodenya, **K-Means**, membentuk kelompok berdasarkan kedekatan jarak ke pusat kelompok (*centroid*). Namun hasilnya dapat berubah bila data atau sampel yang digunakan berbeda. Oleh karena itu, hasil pengelompokan perlu diuji kestabilannya.
 
 **Bootstrap** (pengambilan sampel ulang dengan pengembalian) digunakan untuk menjawab pertanyaan tersebut: *apakah keanggotaan kluster tetap konsisten ketika data diganggu (diresampling)?* Kestabilan diukur dengan indeks Jaccard (per kluster), *Adjusted Rand Index*/ARI, *Fowlkes-Mallows Index*/FMI, dan *Variation of Information*/VI (keseluruhan), serta proporsi konsistensi penempatan (per wilayah).
-
+</div>
 ---
 
 # 🎯 **Tujuan Penelitian**
@@ -142,14 +142,14 @@ flowchart LR
     D --> E[Bootstrap<br/>B = 1.000, label switching]
     E --> F[Evaluasi Kestabilan<br/>kluster, global, wilayah]
 ```
-
+<div align="justify">
 1. **Persiapan data:** pemeriksaan data hilang dan data ganda serta identifikasi dan penanganan pencilan.
 2. **Eksplorasi data:** statistik deskriptif, distribusi dan sebaran data, serta korelasi antarindikator.
 3. **Prapemrosesan dan uji kecenderungan kluster:** uji multikolinearitas (VIF), standarisasi data (Z-score), serta uji kecenderungan kluster dengan Statistik Hopkins.
 4. **Klasterisasi K-Means:** penentuan jumlah kluster optimal (Elbow, Silhouette, Gap Statistic), pembentukan dan profilisasi kluster, validasi internal awal dengan silhouette.
 5. **Resampling bootstrap:** rancangan simulasi, penanganan *label switching*, dan pengukuran kesesuaian (ARI, FMI, VI).
 6. **Evaluasi kestabilan:** kestabilan tiap kluster, keseluruhan, dan tiap wilayah.
-
+</div>
 **Ringkasan metode**
 
 <div align="center">
@@ -188,9 +188,9 @@ Kriteria kestabilan Jaccard (Hennig, 2007): sangat stabil (≥ 0,85), stabil (0,
 ---
 
 ## A. Persiapan Data
-
+<div align="justify">
 **Pemeriksaan data hilang dan ganda.** Tidak ditemukan nilai hilang (0 sel) maupun baris atau nama wilayah ganda (0), sehingga tidak diperlukan imputasi atau penghapusan observasi. Seluruh 38 baris adalah wilayah administratif unik.
-
+</div>
 **Identifikasi pencilan.** Dua pendekatan dipakai: (1) univariat dengan aturan IQR dan (2) multivariat dengan jarak Mahalanobis kuadrat (batas kritis χ²₀,₉₇₅;₆ = 14,45).
 
 <div align="center">
@@ -228,8 +228,9 @@ Kriteria kestabilan Jaccard (Hennig, 2007): sangat stabil (≥ 0,85), stabil (0,
 <img src="Image/Gambar1.png" alt="Outlier Multivariat Mahalanobis" width="75%">
 </div>
 
+<div align="justify">
 Secara multivariat hanya Kabupaten Sumenep yang melampaui batas kritis (D² = 21,38 > 14,45), karena kombinasi RLS rendah (6,34 tahun) dan kemiskinan tinggi (18,70%) dengan pengeluaran per kapita yang relatif tinggi (Rp1.686.980). Seluruh pencilan tetap dipertahankan karena mencerminkan kesenjangan riil antarwilayah. Dampaknya terhadap kekokohan kluster dievaluasi pada tahap bootstrap.
-
+</div>
 ---
 
 ## B. Statistik Deskriptif dan Eksplorasi Data
@@ -324,7 +325,9 @@ Secara multivariat hanya Kabupaten Sumenep yang melampaui batas kritis (D² = 21
 
 </div>
 
+<div align="justify">
 Ketimpangan paling menonjol pada dimensi kemiskinan dan ekonomi: persentase penduduk miskin berkisar 3,31% (Kota Batu) hingga 21,76% (Kabupaten Sampang). Rata-rata UMK (Rp2,69 juta) lebih tinggi daripada median (Rp2,26 juta), menandakan sebaran menceng ke kanan. Perbedaan skala antarindikator menegaskan perlunya standarisasi sebelum menghitung jarak.
+</div>
 
 ### Distribusi dan Sebaran Data
 
@@ -332,7 +335,9 @@ Ketimpangan paling menonjol pada dimensi kemiskinan dan ekonomi: persentase pend
 <img src="Image/Gambar2.png" alt="Distribusi dan sebaran enam indikator" width="80%">
 </div>
 
+<div align="justify">
 Koefisien kemencengan: AHH (−0,90; ke kiri), RLS (0,31; relatif simetris), AMH (−0,79; ke kiri), Pengeluaran (0,99; ke kanan), % Miskin (0,70; ke kanan), UMK (1,55; ke kanan). Sebanyak 76,3% wilayah memiliki AHH di atas 71 tahun dan 81,6% memiliki AMH di atas 90%, tetapi ekor kiri masih ditempati Bondowoso, Probolinggo, dan Pamekasan (AHH terendah) serta Sampang, Situbondo, dan Probolinggo (AMH terendah). Pada UMK, 73,7% wilayah berada di Rp2,8 juta ke bawah, sedangkan lima wilayah industri berada di atas Rp4,5 juta.
+</div>
 
 ### Korelasi Antarindikator
 
@@ -458,9 +463,10 @@ Semua indikator memiliki VIF < 10 sehingga keenam indikator dipertahankan.
 
 </div>
 
+<div align="justify">
 **Uji kecenderungan kluster (Statistik Hopkins).** 
 Dengan n = 10 titik sampel diperoleh H = 0,6622, pada tiga seed berbeda rata-ratanya 0,6542 (rentang 0,6344–0,6659). Seluruh nilai berada di atas 0,50, sehingga data memiliki kecenderungan membentuk kluster, namun dengan separasi moderat. Karena itu, evaluasi stabilitas pasca-klasterisasi tetap penting.
-
+</div>
 ---
 
 ## D. Klasterisasi K-Means
@@ -533,7 +539,9 @@ Dievaluasi pada K = 1–10 (`nstart = 50`) dengan tiga kriteria: Elbow (WSS), Av
 
 </div>
 
+<div align="justify">
 WSS turun tajam hingga K = 4 lalu melandai; Gap Statistic mencapai puncak lokal pada K = 4. Silhouette sedikit lebih tinggi pada K = 5 (0,3903), tetapi dengan mempertimbangkan keseimbangan antara kekompakan statistik dan interpretabilitas (memisahkan kawasan industri ber-UMK tinggi dari kelompok kota maju), K = 4 ditetapkan sebagai jumlah kluster optimal.
+</div>
 
 ### 2. Pembentukan dan Profilisasi Kluster
 
@@ -735,7 +743,9 @@ K-Means dijalankan pada data terstandarisasi dengan `K = 4`, `nstart = 50`, dan 
 
 </div>
 
+<div align="justify">
 Terlihat aglomerasi geografis yang jelas seperti pada Kluster 1 yang membentuk koridor metropolitan Gerbangkertosusila, Kluster 2 berupa kantong perkotaan di tengah wilayah agraris, Kluster 3 mendominasi barat, tengah, dan selatan, sedangkan pada Kluster 4 yang terkonsentrasi di seluruh Pulau Madura dan Tapal Kuda bagian timur (Probolinggo, Situbondo, Bondowoso, Jember).
+</div>
 
 ### 4. Validasi Internal Awal
 
@@ -743,20 +753,25 @@ Terlihat aglomerasi geografis yang jelas seperti pada Kluster 1 yang membentuk k
 <img src="Image/Gambar6.png" alt="Silhouette plot dan proyeksi PCA" width="90%">
 </div>
 
+<div align="justify">
 Rata-rata silhouette keseluruhan 0,3748, termasuk struktur kelompok lemah menurut Kaufman dan Rousseeuw (1990). Silhouette per kluster: 0,1684 / 0,4088 / 0,4618 / 0,2848 (terkompak Kluster 3, terendah Kluster 1). Nilai terendah per wilayah dimiliki Kab. Pasuruan (−0,0153, bernilai negatif sehingga berada di perbatasan) dan Kab. Sumenep (0,0478). Dua komponen utama PCA menjelaskan 82,8% keragaman (PC1 68,3%, PC2 14,4%) dan memperlihatkan beberapa wilayah transisi di dekat batas antarkluster.
+</div>
 
 ---
 
 ## E. Resampling dengan Bootstrap
 
 **Rancangan simulasi**
-
+<div align="justify">
 1. Pada setiap iterasi b = 1, 2, …, B ditarik sampel acak berukuran n = 38 dengan pengembalian dari matriks terstandarisasi Z.
 2. B = 1.000 ulangan, dengan `set.seed(2026)` untuk reproduksibilitas.
 3. K-Means dijalankan dengan spesifikasi identik (K = 4, `nstart = 50`) tanpa standarisasi ulang agar metrik jarak konsisten.
+</div>
 
+<div align="justify">
 **Penanganan *label switching*.** 
 Penomoran kluster K-Means bersifat arbitrer, sehingga label pada tiap sampel bootstrap tidak dapat dibandingkan langsung dengan label data asli. Masalah ini diatasi dengan dua mekanisme:
+</div>
 
 - **Pencocokan label**
 Berdasarkan indeks Jaccard maksimum (Hennig, 2007) pada observasi unik yang terpilih di sampel bootstrap ke-b:
@@ -836,7 +851,9 @@ $$J(C_k, C_m^{(b)}) = \frac{|C_k \cap C_m^{(b)}|}{|C_k \cup C_m^{(b)}|}$$
 
 </div>
 
+<div align="justify">
 Kluster 3 dan 4 paling tangguh. Kluster 1 paling bervariasi (SD 0,2719), kemungkinan karena anggotanya sedikit (5 wilayah) dan sensitif terhadap wilayah perbatasan saat resampling.
+</div>
 
 ### 2. Kestabilan Keseluruhan
 
@@ -887,7 +904,9 @@ Kluster 3 dan 4 paling tangguh. Kluster 1 paling bervariasi (SD 0,2719), kemungk
 
 </div>
 
+<div align="justify">
 Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI dan FMI mendekati 1, sedangkan VI rendah (semakin kecil semakin konsisten). Histogram menunjukkan banyak replikasi berada tepat di nilai 1,0 (partisi identik dengan data asli).
+</div>
 
 ### 3. Kestabilan Tiap Wilayah
 
@@ -974,11 +993,14 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 
 </div>
 
+<div align="justify">
 - 32 dari 38 wilayah (84,2%) sangat konsisten (≥ 90%), 3 wilayah cukup stabil, dan 3 wilayah berada di bawah 75%.
 - Kota Probolinggo berjarak 1,64 ke *centroid* Kluster 2 dan 1,96 ke Kluster 3, Kab. Pasuruan berjarak 2,46 ke Kluster 1 dan 2,98 ke Kluster 3. Karakter hibrida ini membuat keanggotaannya mudah berpindah ketika komposisi sampel berubah. Sedangkan Kab. Sumenep, meski pencilan multivariat, tetap stabil (85,7%) di Kluster 4.
+</div>
 
 ---
 
+<div align="justify">
 # ✅ **Kesimpulan**
 
 ### Kesimpulan
@@ -989,6 +1011,7 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 4. Walau silhouette awal tergolong lemah (0,3748), bootstrap membuktikan stabilitas global tinggi (ARI 0,8719; FMI 0,9107; VI 0,2630).
 5. Kluster 3 dan 4 sangat stabil; Kluster 1 dan 2 stabil.
 6. 32 dari 38 wilayah sangat konsisten. Tiga wilayah perbatasan adalah Kota Probolinggo, Kab. Pasuruan, dan Kota Surabaya.
+</div>
 
 # 👥 **Tim Penyusun**
 
@@ -1020,7 +1043,7 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 </div>
 
 ---
-
+<div align="justify">
 # 📚 **Referensi**
 
 - Badan Pusat Statistik Provinsi Jawa Timur. (2024). *Provinsi Jawa Timur dalam Angka 2024 / Indikator Sosial Ekonomi Kabupaten/Kota Tahun 2023*.
@@ -1032,3 +1055,4 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 - Mulyana, A. A., Juwita, A. R., Siregar, A. M., & Fauzi, A. (2024). Penerapan Algoritma K-Means Clustering dan Hierarchical Clustering dalam Mengelompokkan Data Pengangguran di Karawang. *Jurnal Algoritma, 21*(2), 209–220.
 - Tibshirani, R., Walther, G., & Hastie, T. (2001). Estimating the number of clusters in a data set via the gap statistic. *JRSS Series B, 63*(2), 411–423.
 - Yu, H., Chapman, B., DiFlorio, A., Eischen, E., Gotz, D., Jacob, M., & Blair, R. H. (2019). Bootstrapping estimates of stability for clusters, observations and model selection. *Computational Statistics, 34*(1), 349–372.
+</div>
