@@ -144,7 +144,8 @@ flowchart LR
     E --> F[Evaluasi Kestabilan<br/>kluster, global, wilayah]
 ```
 <div align="justify">
-1. **Persiapan data:** Pemeriksaan data hilang dan data ganda serta identifikasi dan penanganan pencilan.
+  
+1. **Persiapan data:** pemeriksaan data hilang dan data ganda serta identifikasi dan penanganan pencilan.
 
 2. **Eksplorasi data:** statistik deskriptif, distribusi dan sebaran data, serta korelasi antarindikator.
 
@@ -332,6 +333,7 @@ Secara multivariat hanya Kabupaten Sumenep yang melampaui batas kritis (D² = 21
 </div>
 
 <div align="justify">
+  
 Ketimpangan paling menonjol pada dimensi kemiskinan dan ekonomi: persentase penduduk miskin berkisar 3,31% (Kota Batu) hingga 21,76% (Kabupaten Sampang). Rata-rata UMK (Rp2,69 juta) lebih tinggi daripada median (Rp2,26 juta), menandakan sebaran menceng ke kanan. Perbedaan skala antarindikator menegaskan perlunya standarisasi sebelum menghitung jarak.
 </div>
 
@@ -342,6 +344,7 @@ Ketimpangan paling menonjol pada dimensi kemiskinan dan ekonomi: persentase pend
 </div>
 
 <div align="justify">
+  
 Koefisien kemencengan: AHH (−0,90; ke kiri), RLS (0,31; relatif simetris), AMH (−0,79; ke kiri), Pengeluaran (0,99; ke kanan), % Miskin (0,70; ke kanan), UMK (1,55; ke kanan). Sebanyak 76,3% wilayah memiliki AHH di atas 71 tahun dan 81,6% memiliki AMH di atas 90%, tetapi ekor kiri masih ditempati Bondowoso, Probolinggo, dan Pamekasan (AHH terendah) serta Sampang, Situbondo, dan Probolinggo (AMH terendah). Pada UMK, 73,7% wilayah berada di Rp2,8 juta ke bawah, sedangkan lima wilayah industri berada di atas Rp4,5 juta.
 </div>
 
@@ -470,8 +473,10 @@ Semua indikator memiliki VIF < 10 sehingga keenam indikator dipertahankan.
 </div>
 
 <div align="justify">
+  
 **Uji kecenderungan kluster (Statistik Hopkins).** 
 Dengan n = 10 titik sampel diperoleh H = 0,6622, pada tiga seed berbeda rata-ratanya 0,6542 (rentang 0,6344–0,6659). Seluruh nilai berada di atas 0,50, sehingga data memiliki kecenderungan membentuk kluster, namun dengan separasi moderat. Karena itu, evaluasi stabilitas pasca-klasterisasi tetap penting.
+
 </div>
 ---
 
@@ -546,7 +551,9 @@ Dievaluasi pada K = 1–10 (`nstart = 50`) dengan tiga kriteria: Elbow (WSS), Av
 </div>
 
 <div align="justify">
+  
 WSS turun tajam hingga K = 4 lalu melandai; Gap Statistic mencapai puncak lokal pada K = 4. Silhouette sedikit lebih tinggi pada K = 5 (0,3903), tetapi dengan mempertimbangkan keseimbangan antara kekompakan statistik dan interpretabilitas (memisahkan kawasan industri ber-UMK tinggi dari kelompok kota maju), K = 4 ditetapkan sebagai jumlah kluster optimal.
+
 </div>
 
 ### 2. Pembentukan dan Profilisasi Kluster
@@ -750,7 +757,9 @@ K-Means dijalankan pada data terstandarisasi dengan `K = 4`, `nstart = 50`, dan 
 </div>
 
 <div align="justify">
+
 Terlihat aglomerasi geografis yang jelas seperti pada Kluster 1 yang membentuk koridor metropolitan Gerbangkertosusila, Kluster 2 berupa kantong perkotaan di tengah wilayah agraris, Kluster 3 mendominasi barat, tengah, dan selatan, sedangkan pada Kluster 4 yang terkonsentrasi di seluruh Pulau Madura dan Tapal Kuda bagian timur (Probolinggo, Situbondo, Bondowoso, Jember).
+
 </div>
 
 ### 4. Validasi Internal Awal
@@ -760,7 +769,9 @@ Terlihat aglomerasi geografis yang jelas seperti pada Kluster 1 yang membentuk k
 </div>
 
 <div align="justify">
+  
 Rata-rata silhouette keseluruhan 0,3748, termasuk struktur kelompok lemah menurut Kaufman dan Rousseeuw (1990). Silhouette per kluster: 0,1684 / 0,4088 / 0,4618 / 0,2848 (terkompak Kluster 3, terendah Kluster 1). Nilai terendah per wilayah dimiliki Kab. Pasuruan (−0,0153, bernilai negatif sehingga berada di perbatasan) dan Kab. Sumenep (0,0478). Dua komponen utama PCA menjelaskan 82,8% keragaman (PC1 68,3%, PC2 14,4%) dan memperlihatkan beberapa wilayah transisi di dekat batas antarkluster.
+
 </div>
 
 ---
@@ -769,9 +780,11 @@ Rata-rata silhouette keseluruhan 0,3748, termasuk struktur kelompok lemah menuru
 
 **Rancangan simulasi**
 <div align="justify">
+  
 1. Pada setiap iterasi b = 1, 2, …, B ditarik sampel acak berukuran n = 38 dengan pengembalian dari matriks terstandarisasi Z.
 2. B = 1.000 ulangan, dengan `set.seed(2026)` untuk reproduksibilitas.
 3. K-Means dijalankan dengan spesifikasi identik (K = 4, `nstart = 50`) tanpa standarisasi ulang agar metrik jarak konsisten.
+
 </div>
 
 <div align="justify">
@@ -858,7 +871,9 @@ $$J(C_k, C_m^{(b)}) = \frac{|C_k \cap C_m^{(b)}|}{|C_k \cup C_m^{(b)}|}$$
 </div>
 
 <div align="justify">
+  
 Kluster 3 dan 4 paling tangguh. Kluster 1 paling bervariasi (SD 0,2719), kemungkinan karena anggotanya sedikit (5 wilayah) dan sensitif terhadap wilayah perbatasan saat resampling.
+
 </div>
 
 ### 2. Kestabilan Keseluruhan
@@ -911,7 +926,9 @@ Kluster 3 dan 4 paling tangguh. Kluster 1 paling bervariasi (SD 0,2719), kemungk
 </div>
 
 <div align="justify">
+  
 Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI dan FMI mendekati 1, sedangkan VI rendah (semakin kecil semakin konsisten). Histogram menunjukkan banyak replikasi berada tepat di nilai 1,0 (partisi identik dengan data asli).
+
 </div>
 
 ### 3. Kestabilan Tiap Wilayah
@@ -1000,13 +1017,16 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 </div>
 
 <div align="justify">
+  
 - 32 dari 38 wilayah (84,2%) sangat konsisten (≥ 90%), 3 wilayah cukup stabil, dan 3 wilayah berada di bawah 75%.
 - Kota Probolinggo berjarak 1,64 ke *centroid* Kluster 2 dan 1,96 ke Kluster 3, Kab. Pasuruan berjarak 2,46 ke Kluster 1 dan 2,98 ke Kluster 3. Karakter hibrida ini membuat keanggotaannya mudah berpindah ketika komposisi sampel berubah. Sedangkan Kab. Sumenep, meski pencilan multivariat, tetap stabil (85,7%) di Kluster 4.
+
 </div>
 
 ---
 
 <div align="justify">
+  
 # ✅ **Kesimpulan**
 
 ### Kesimpulan
@@ -1017,6 +1037,7 @@ Partisi K-Means dengan K = 4 memiliki stabilitas global yang tinggi yaitu ARI da
 4. Walau silhouette awal tergolong lemah (0,3748), bootstrap membuktikan stabilitas global tinggi (ARI 0,8719; FMI 0,9107; VI 0,2630).
 5. Kluster 3 dan 4 sangat stabil; Kluster 1 dan 2 stabil.
 6. 32 dari 38 wilayah sangat konsisten. Tiga wilayah perbatasan adalah Kota Probolinggo, Kab. Pasuruan, dan Kota Surabaya.
+
 </div>
 
 # 👥 **Tim Penyusun**
